@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | AgroConnect</title>
+
+    <link rel="stylesheet" href="contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-leaf"></i>
+            AgroConnect
+        </a>
+
+        <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="farmer.html">Farmers</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+    <header class="contact-hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                <i class="fa-solid fa-envelope"></i>
+                We're Here to Help
+            </span>
+
+            <h1>
+                Let's Start a
+                <span>Conversation</span>
+            </h1>
+
+            <p>
+                Have questions, ideas or feedback about AgroConnect?
+                We would love to hear from you.
+            </p>
+
+            <a href="#contact-area" class="btn btn-primary">
+                Contact Us
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- CONTACT AREA -->
+    <section class="section contact-section" id="contact-area">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">Get in Touch</span>
+
+                <h2 class="section-title">
+                    Contact AgroConnect
+                </h2>
+
+                <p>
+                    Send us a message or explore the ways you can
+                    reach the AgroConnect team.
+                </p>
+
+            </div>
+
+            <div class="contact-layout">
+
+                <!-- CONTACT INFORMATION -->
+                <div class="contact-info reveal">
+
+                    <h3>Contact Information</h3>
+
+                    <p class="info-description">
+                        We welcome your questions, suggestions and
+                        feedback about our agricultural platform.
+                    </p>
+
+                    <div class="info-card">
+
+                        <div class="info-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@agroconnect.com</p>
+                        </div>
+
+                    </div>
+
+                    <div class="info-card">
+
+                        <div class="info-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+251 900 000 000</p>
+                        </div>
+
+                    </div>
+
+                    <div class="info-card">
+
+                        <div class="info-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <h4>Location</h4>
+                            <p>Ethiopia</p>
+                        </div>
+
+                    </div>
+
+                    <div class="info-card">
+
+                        <div class="info-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+
+                        <div>
+                            <h4>Support</h4>
+                            <p>Online inquiries</p>
+                        </div>
+
+                    </div>
+
+                    <div class="social-area">
+
+                        <h4>Connect With Us</h4>
+
+                        <div class="social-links">
+
+                            <a href="#" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                            <a href="#" aria-label="Telegram">
+                                <i class="fa-brands fa-telegram"></i>
+                            </a>
+
+                            <a href="#" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form-wrapper reveal">
+
+                    <form id="contactForm" class="contact-form">
+
+                        <div class="form-heading">
+
+                            <h3>Send Us a Message</h3>
+
+                            <p>
+                                Fill out the form below and share
+                                your message with us.
+                            </p>
+
+                        </div>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="firstName">First Name</label>
+
+                                <input type="text" id="firstName" name="firstName" placeholder="Enter your first name"
+                                    required minlength="2">
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="lastName">Last Name</label>
+
+                                <input type="text" id="lastName" name="lastName" placeholder="Enter your last name"
+                                    required minlength="2">
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="subject">Subject</label>
+
+                            <select id="subject" name="subject" required>
+
+                                <option value="">Select a subject</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                                <option value="Farmer Support">Farmer Support</option>
+                                <option value="Customer Support">Customer Support</option>
+                                <option value="Technical Issue">Technical Issue</option>
+                                <option value="Feedback">Feedback</option>
+                                <option value="Partnership">Partnership</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="message">Message</label>
+
+                            <textarea id="message" name="message" placeholder="Write your message here..." rows="6"
+                                minlength="10" required></textarea>
+
+                        </div>
+
+                        <div class="form-group checkbox-group">
+
+                            <input type="checkbox" id="privacy" required>
+
+                            <label for="privacy">
+                                I agree to submit this information for
+                                contact purposes.
+                            </label>
+
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+
+                            <span>Send Message</span>
+
+                            <i class="fa-solid fa-paper-plane"></i>
+
+                        </button>
+
+                        <p id="formMessage" class="form-message" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SUPPORT SECTION -->
+    <section class="section support-section">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">Need Assistance?</span>
+
+                <h2 class="section-title">
+                    How Can We Help?
+                </h2>
+
+                <p>
+                    AgroConnect aims to make agricultural connections
+                    easier for everyone.
+                </p>
+
+            </div>
+
+            <div class="support-grid">
+
+                <article class="support-card reveal">
+
+                    <div class="support-icon">
+                        <i class="fa-solid fa-tractor"></i>
+                    </div>
+
+                    <h3>For Farmers</h3>
+
+                    <p>
+                        Learn how to showcase your agricultural products
+                        and connect with potential customers.
+                    </p>
+
+                    <a href="farmer.html" class="support-link">
+                        Explore Farmers
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="support-card reveal">
+
+                    <div class="support-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+
+                    <h3>For Customers</h3>
+
+                    <p>
+                        Discover agricultural products and explore
+                        available farmers through our platform.
+                    </p>
+
+                    <a href="product.html" class="support-link">
+                        Explore Products
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="support-card reveal">
+
+                    <div class="support-icon">
+                        <i class="fa-solid fa-circle-question"></i>
+                    </div>
+
+                    <h3>General Support</h3>
+
+                    <p>
+                        Send us your questions, feedback or ideas
+                        about improving AgroConnect.
+                    </p>
+
+                    <a href="#contact-area" class="support-link">
+                        Send Inquiry
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section reveal">
+
+        <div class="container cta-content">
+
+            <h2>
+                Growing Together Starts With a Connection
+            </h2>
+
+            <p>
+                Explore AgroConnect and become part of a
+                connected agricultural marketplace.
+            </p>
+
+            <a href="index.html" class="btn btn-white">
+                Explore AgroConnect
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-leaf"></i>
+                    AgroConnect
+                </a>
+
+                <p>
+                    Connecting farmers and customers through
+                    technology and agricultural opportunities.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="farmer.html">Farmers</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AgroConnect. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="jquery-4-1-0.js"></script>
+    <script src="contact.js"></script>
+
+</body>
+
+</html>

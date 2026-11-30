@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Connect farmers directly with customers. Discover fresh agricultural products and support local farmers.">
+    <title>AgriConnect | Farmer & Customer Marketplace</title>
+
+    <link rel="stylesheet" href="home.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container navbar">
+
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🌱</span>
+                <span>AgriConnect</span>
+            </a>
+
+            <!-- Navigation -->
+            <ul class="nav-links" id="navLinks">
+                <li>
+                    <a href="index.html" class="active">Home</a>
+                </li>
+
+                <li>
+                    <a href="product.html">Products</a>
+                </li>
+
+                <li>
+                    <a href="farmer.html">Farmers</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Login and Register -->
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Register</a>
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-controls="navLinks"
+                aria-expanded="false" type="button">
+                <span id="menuIcon">☰</span>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="hero-tag">🌿 Growing Together</span>
+
+                <h1>
+                    Connecting Farmers
+                    <span>Directly to Customers</span>
+                </h1>
+
+                <p>
+                    Discover fresh agricultural products, support local farmers,
+                    and make buying and selling agricultural products easier.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="product.html" class="primary-btn">
+                        Explore Products
+                    </a>
+
+                    <a href="register.html" class="secondary-btn">
+                        Become a Farmer
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>Fresh</h3>
+                        <p>Farm Products</p>
+                    </div>
+
+                    <div>
+                        <h3>Direct</h3>
+                        <p>Farmer Connection</p>
+                    </div>
+
+                    <div>
+                        <h3>Simple</h3>
+                        <p>Online Shopping</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="hero-images.jpg" alt="Farmers harvesting fresh agricultural products">
+
+                <div class="floating-card">
+                    <span>🌾</span>
+                    <div>
+                        <h4>Fresh From Farms</h4>
+                        <p>Connecting local producers</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <div class="container">
+
+            <div class="search-box">
+
+
+                <div class="search-input">
+                    <span>🔍</span>
+                    <input type="text" id="searchInput" placeholder="Search vegetables, fruits, grains...">
+                </div>
+
+                <select id="categorySelect">
+                    <option value="">All Categories</option>
+                    <!-- Cereals -->
+                    <option value="maize">Maize (Corn)</option>
+                    <option value="teff">Teff</option>
+                    <option value="wheat">Wheat</option>
+                    <option value="barley">Barley</option>
+                    <option value="sorghum">Sorghum</option>
+                    <option value="millet">Millet</option>
+
+                    <!-- Vegetables -->
+                    <option value="tomato">Tomato</option>
+                    <option value="potato">Potato</option>
+                    <option value="onion">Onion</option>
+                    <option value="garlic">Garlic</option>
+                    <option value="cabbage">Cabbage</option>
+                    <option value="carrot">Carrot</option>
+                    <option value="beetroot">Beetroot</option>
+                    <option value="lettuce">Lettuce</option>
+                    <option value="spinach">Spinach</option>
+                    <option value="kale">Kale</option>
+                    <option value="green_pepper">Green Pepper</option>
+                    <option value="red_pepper">Red Pepper</option>
+                    <option value="hot_pepper">Hot Pepper</option>
+                    <option value="broccoli">Broccoli</option>
+                    <option value="cauliflower">Cauliflower</option>
+                    <option value="cucumber">Cucumber</option>
+                    <option value="pumpkin">Pumpkin</option>
+                    <option value="zucchini">Zucchini</option>
+                    <option value="eggplant">Eggplant</option>
+                    <option value="green_bean">Green Bean</option>
+                    <option value="peas">Peas</option>
+                    <option value="okra">Okra</option>
+                    <option value="celery">Celery</option>
+                    <option value="radish">Radish</option>
+                    <option value="sweet_potato">Sweet Potato</option>
+                    <option value="ginger">Ginger</option>
+
+                    <!-- Fruits -->
+                    <option value="banana">Banana</option>
+                    <option value="mango">Mango</option>
+                    <option value="avocado">Avocado</option>
+                    <option value="papaya">Papaya</option>
+                    <option value="orange">Orange</option>
+                    <option value="lemon">Lemon</option>
+                    <option value="watermelon">Watermelon</option>
+                    <option value="apple">Apple</option>
+
+
+
+
+
+
+                </select>
+
+                <button id="searchBtn" class="search-btn">
+                    Search
+                </button>
+
+            </div>
+            <p id="searchStatus" aria-live="polite"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="categories section-padding">
+
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Explore Products</span>
+                <h2>Shop by Category</h2>
+                <p>Discover agricultural products from local farmers.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <a href="product.html?category=vegetables" class="category-card">
+                    <div class="category-icon">🥬</div>
+                    <h3>Vegetables</h3>
+                    <p>Fresh vegetables</p>
+                </a>
+
+                <a href="product.html?category=fruits" class="category-card">
+                    <div class="category-icon">🍎</div>
+                    <h3>Fruits</h3>
+                    <p>Healthy fresh fruits</p>
+                </a>
+
+                <a href="product.html?category=grains" class="category-card">
+                    <div class="category-icon">🌾</div>
+                    <h3>Grains</h3>
+                    <p>Quality grains</p>
+                </a>
+
+                <a href="product.html?category=dairy" class="category-card">
+                    <div class="category-icon">🥛</div>
+                    <h3>Dairy</h3>
+                    <p>Fresh dairy products</p>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Products -->
+    <section class="products-section section-padding">
+
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Popular Products</span>
+                <h2>Featured Products</h2>
+                <p>Explore products available from our farming community.</p>
+            </div>
+            <p id="resultCount"></p>
+
+            <div class="product-grid">
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="tomatoo.jpg" alt="Fresh tomatoes">
+                        <span class="product-badge">Fresh</span>
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category">Vegetables</span>
+                        <h3>Fresh Tomatoes</h3>
+                        <p>Available from local farmers</p>
+
+                        <div class="product-bottom">
+                            <h4>Price on listing</h4>
+                            <a href="product-details.html" class="view-btn">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="banna.jpg" alt="Fresh bananas">
+                        <span class="product-badge">Fresh</span>
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category">Fruits</span>
+                        <h3>Fresh Bananas</h3>
+                        <p>Available from local farmers</p>
+
+                        <div class="product-bottom">
+                            <h4>Price on listing</h4>
+                            <a href="product-details.html" class="view-btn">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="eheat.jpg" alt="Quality wheat">
+                        <span class="product-badge">Quality</span>
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category">Grains</span>
+                        <h3>Wheat</h3>
+                        <p>Available from local farmers</p>
+
+                        <div class="product-bottom">
+                            <h4>Price on listing</h4>
+                            <a href="product-details.html" class="view-btn">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="potato.jpg" alt="Fresh potatoes">
+                        <span class="product-badge">Fresh</span>
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category">Vegetables</span>
+                        <h3>Potatoes</h3>
+                        <p>Available from local farmers</p>
+
+                        <div class="product-bottom">
+                            <h4>Price on listing</h4>
+                            <a href="product-details.html" class="view-btn">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="center-btn">
+                <a href="product.html" class="primary-btn">
+                    View All Products
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- How It Works -->
+    <section class="how-section section-padding">
+
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-tag">Simple Process</span>
+                <h2>How AgriConnect Works</h2>
+                <p>Our platform makes buying and selling agricultural products easier.</p>
+            </div>
+
+            <div class="how-grid">
+
+                <div class="how-card">
+                    <div class="how-icon">👨‍🌾</div>
+                    <h3>Farmers Register</h3>
+                    <p>Farmers create accounts and provide their farm information.</p>
+                </div>
+
+                <div class="how-card">
+                    <div class="how-icon">📦</div>
+                    <h3>List Products</h3>
+                    <p>Farmers list products, prices and available quantities.</p>
+                </div>
+
+                <div class="how-card">
+                    <div class="how-icon">🛒</div>
+                    <h3>Customers Order</h3>
+                    <p>Customers discover products and place orders.</p>
+                </div>
+
+                <div class="how-card">
+                    <div class="how-icon">🚚</div>
+                    <h3>Manage Delivery</h3>
+                    <p>Farmers and customers coordinate order delivery.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Farmer Call to Action -->
+    <section class="farmer-cta section-padding">
+
+        <div class="container cta-content">
+
+            <div class="cta-text">
+                <span class="section-tag">For Farmers</span>
+                <h2>Grow Your Business With AgriConnect</h2>
+
+                <p>
+                    Join our platform to showcase your agricultural products,
+                    reach more customers and manage your product listings.
+                </p>
+
+                <a href="farmer-register.html" class="primary-btn">
+                    Register as Farmer
+                </a>
+            </div>
+
+            <div class="cta-image">
+                <img src="farmer1.jpg" alt="Farmer working on a farm">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    🌱 Agri<span>Connect</span>
+                </a>
+
+                <p>
+                    Connecting farmers and customers through a
+                    simple agricultural marketplace.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="product.html">Products</a>
+                <a href="farmer.html">Farmers</a>
+                <a href="about.html">About</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Account</h3>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <a href="farmer-register.html">Become a Farmer</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <a href="contact.html">Contact Us</a>
+                <p>AgriConnect Marketplace</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AgriConnect. All rights reserved.</p>
+        </div>
+
+    </footer>
+    <script src="jquery-4-1-0.js"></script>
+    <script src="home.js"></script>
+
+</body>
+
+</html>

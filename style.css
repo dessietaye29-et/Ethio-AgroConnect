@@ -1,0 +1,740 @@
+/* =====================================================
+   AGROCONNECT - COMPLETE GLOBAL THEME SYSTEM
+   6 THEMES | ALL WEBSITE ELEMENTS
+===================================================== */
+
+
+/* =====================================================
+   1. DEFAULT LIGHT THEME
+===================================================== */
+
+:root,
+body[data-theme="light"] {
+
+    --bg-color: #F8FAFC;
+    --surface-color: #FFFFFF;
+    --surface-secondary: #F1F5F9;
+
+    --text-color: #111827;
+    --heading-color: #0F172A;
+    --muted-color: #475569;
+
+    --primary-color: #16A34A;
+    --primary-hover: #15803D;
+    --primary-soft: #DCFCE7;
+
+    --nav-color: #FFFFFF;
+    --footer-color: #F1F5F9;
+
+    --border-color: #E2E8F0;
+    --input-bg: #FFFFFF;
+
+    --button-text: #FFFFFF;
+    --link-color: #15803D;
+
+    --success-color: #15803D;
+    --warning-color: #D97706;
+    --danger-color: #DC2626;
+
+    --shadow-color: rgba(0, 0, 0, 0.08);
+    --overlay-color: rgba(0, 0, 0, 0.04);
+}
+
+
+/* =====================================================
+   2. OCEAN BLUE
+===================================================== */
+
+body[data-theme="ocean"] {
+
+    --bg-color: #DFF6FF;
+    --surface-color: #BFE8F5;
+    --surface-secondary: #EAF9FF;
+
+    --text-color: #111827;
+    --heading-color: #0F172A;
+    --muted-color: #374151;
+
+    --primary-color: #087E9A;
+    --primary-hover: #075E75;
+    --primary-soft: #A5E3F5;
+
+    --nav-color: #A5DFF0;
+    --footer-color: #BFE8F5;
+
+    --border-color: #90D5E8;
+    --input-bg: #F0FAFF;
+
+    --button-text: #FFFFFF;
+    --link-color: #075985;
+
+    --success-color: #15803D;
+    --warning-color: #B45309;
+    --danger-color: #B91C1C;
+
+    --shadow-color: rgba(8, 47, 73, 0.12);
+    --overlay-color: rgba(8, 47, 73, 0.04);
+}
+
+
+/* =====================================================
+   3. FOREST GREEN
+===================================================== */
+
+body[data-theme="forest"] {
+
+    --bg-color: #E3F5E8;
+    --surface-color: #C8E8D1;
+    --surface-secondary: #F0FFF4;
+
+    --text-color: #111827;
+    --heading-color: #0F172A;
+    --muted-color: #374151;
+
+    --primary-color: #267341;
+    --primary-hover: #14532D;
+    --primary-soft: #A7DDB8;
+
+    --nav-color: #B7DEC4;
+    --footer-color: #C8E8D1;
+
+    --border-color: #9AC9A9;
+    --input-bg: #F4FFF7;
+
+    --button-text: #FFFFFF;
+    --link-color: #166534;
+
+    --success-color: #15803D;
+    --warning-color: #B45309;
+    --danger-color: #B91C1C;
+
+    --shadow-color: rgba(22, 101, 52, 0.12);
+    --overlay-color: rgba(22, 101, 52, 0.04);
+}
+
+
+/* =====================================================
+   4. LAVENDER
+===================================================== */
+
+body[data-theme="lavender"] {
+
+    --bg-color: #F3E8FF;
+    --surface-color: #E9D5FF;
+    --surface-secondary: #FAF5FF;
+
+    --text-color: #111827;
+    --heading-color: #0F172A;
+    --muted-color: #374151;
+
+    --primary-color: #7E22CE;
+    --primary-hover: #6B21A8;
+    --primary-soft: #D8B4FE;
+
+    --nav-color: #DCC3FA;
+    --footer-color: #E9D5FF;
+
+    --border-color: #C4A8E8;
+    --input-bg: #FAF5FF;
+
+    --button-text: #FFFFFF;
+    --link-color: #6B21A8;
+
+    --success-color: #15803D;
+    --warning-color: #B45309;
+    --danger-color: #B91C1C;
+
+    --shadow-color: rgba(107, 33, 168, 0.12);
+    --overlay-color: rgba(107, 33, 168, 0.04);
+}
+
+
+/* =====================================================
+   5. SUNSHINE
+===================================================== */
+
+body[data-theme="sunshine"] {
+
+    --bg-color: #FEF3C7;
+    --surface-color: #FDE68A;
+    --surface-secondary: #FFFBEB;
+
+    --text-color: #111827;
+    --heading-color: #0F172A;
+    --muted-color: #374151;
+
+    --primary-color: #B45309;
+    --primary-hover: #92400E;
+    --primary-soft: #FCD34D;
+
+    --nav-color: #F9D976;
+    --footer-color: #FDE68A;
+
+    --border-color: #E8C86A;
+    --input-bg: #FFFBEB;
+
+    --button-text: #FFFFFF;
+    --link-color: #92400E;
+
+    --success-color: #15803D;
+    --warning-color: #B45309;
+    --danger-color: #B91C1C;
+
+    --shadow-color: rgba(180, 83, 9, 0.12);
+    --overlay-color: rgba(180, 83, 9, 0.04);
+}
+
+
+/* =====================================================
+   6. ROSE
+===================================================== */
+
+body[data-theme="rose"] {
+
+    --bg-color: #FCE7F3;
+    --surface-color: #FBCFE8;
+    --surface-secondary: #FFF5FA;
+
+    --text-color: #111827;
+    --heading-color: #0F172A;
+    --muted-color: #374151;
+
+    --primary-color: #BE185D;
+    --primary-hover: #9D174D;
+    --primary-soft: #F9A8D4;
+
+    --nav-color: #F6BEDC;
+    --footer-color: #FBCFE8;
+
+    --border-color: #E6A8C8;
+    --input-bg: #FFF5FA;
+
+    --button-text: #FFFFFF;
+    --link-color: #9D174D;
+
+    --success-color: #15803D;
+    --warning-color: #B45309;
+    --danger-color: #B91C1C;
+
+    --shadow-color: rgba(190, 24, 93, 0.12);
+    --overlay-color: rgba(190, 24, 93, 0.04);
+}
+
+
+/* =====================================================
+   7. GLOBAL BODY
+===================================================== */
+
+body {
+
+    background-color: var(--bg-color);
+    color: var(--text-color);
+
+    transition: background-color 0.35s ease,
+        color 0.35s ease;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* =====================================================
+   8. ALL HEADINGS AND TEXT
+===================================================== */
+
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6 {
+
+    color: var(--heading-color);
+    transition: color 0.35s ease;
+}
+
+body p,
+body span,
+body label,
+body li,
+body td,
+body th,
+body small {
+
+    color: var(--text-color);
+    transition: color 0.35s ease;
+}
+
+body .muted,
+body .description,
+body .subtitle {
+
+    color: var(--muted-color);
+}
+
+
+/* =====================================================
+   9. NAVBAR AND HEADER
+===================================================== */
+
+body header,
+body nav,
+body .navbar,
+body .nav-container,
+body .navigation {
+
+    background-color: var(--nav-color);
+    color: var(--text-color);
+
+    border-color: var(--border-color);
+
+    transition: background-color 0.35s ease,
+        color 0.35s ease;
+}
+
+body nav a,
+body .navbar a,
+body header a {
+
+    color: var(--text-color);
+}
+
+body nav a:hover,
+body .navbar a:hover,
+body header a:hover {
+
+    color: var(--primary-color);
+}
+
+
+/* =====================================================
+   10. DROPDOWN AND MENU
+===================================================== */
+
+body .dropdown,
+body .dropdown-menu,
+body .nav-menu,
+body .menu-content {
+
+    background-color: var(--surface-color);
+    color: var(--text-color);
+
+    border-color: var(--border-color);
+
+    box-shadow: 0 8px 25px var(--shadow-color);
+}
+
+body .dropdown a,
+body .dropdown-menu a {
+
+    color: var(--text-color);
+}
+
+body .dropdown a:hover,
+body .dropdown-menu a:hover {
+
+    background-color: var(--primary-soft);
+    color: var(--primary-hover);
+}
+
+
+/* =====================================================
+   11. ALL CARDS
+===================================================== */
+
+body .card,
+body .product-card,
+body .dashboard-card,
+body .farmer-card,
+body .feature-card,
+body .service-card,
+body .stat-card,
+body .info-card,
+body .form-container,
+body .profile-card,
+body .review-card {
+
+    background-color: var(--surface-color);
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+
+    box-shadow: 0 8px 25px var(--shadow-color);
+
+    transition: background-color 0.35s ease,
+        color 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* =====================================================
+   12. PRODUCT CARDS
+===================================================== */
+
+body .product-card {
+
+    overflow: hidden;
+}
+
+body .product-card img {
+
+    transition: transform 0.4s ease;
+}
+
+body .product-card:hover img {
+
+    transform: scale(1.04);
+}
+
+body .product-card .price {
+
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+
+/* =====================================================
+   13. BUTTONS
+===================================================== */
+
+body button,
+body .btn {
+
+    cursor: pointer;
+
+    transition: background-color 0.35s ease,
+        color 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+body .primary-btn,
+body .btn-primary,
+body .register-btn,
+body .login-btn,
+body .submit-btn,
+body .action-btn {
+
+    background-color: var(--primary-color);
+    color: var(--button-text);
+
+    border: 1px solid var(--primary-color);
+}
+
+body .primary-btn:hover,
+body .btn-primary:hover,
+body .register-btn:hover,
+body .login-btn:hover,
+body .submit-btn:hover {
+
+    background-color: var(--primary-hover);
+    color: #FFFFFF;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 20px var(--shadow-color);
+}
+
+body .secondary-btn,
+body .btn-secondary {
+
+    background-color: var(--surface-secondary);
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+}
+
+
+/* =====================================================
+   14. INPUTS AND FORMS
+===================================================== */
+
+body input,
+body textarea,
+body select {
+
+    background-color: var(--input-bg);
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+
+    transition: background-color 0.35s ease,
+        color 0.35s ease,
+        border-color 0.35s ease;
+}
+
+body input::placeholder,
+body textarea::placeholder {
+
+    color: var(--muted-color);
+}
+
+body input:focus,
+body textarea:focus,
+body select:focus {
+
+    outline: none;
+
+    border-color: var(--primary-color);
+
+    box-shadow: 0 0 0 3px var(--shadow-color);
+}
+
+body .input-wrapper {
+
+    background-color: var(--input-bg);
+    border-color: var(--border-color);
+}
+
+
+/* =====================================================
+   15. CHECKBOXES AND RADIO
+===================================================== */
+
+body input[type="checkbox"],
+body input[type="radio"] {
+
+    accent-color: var(--primary-color);
+}
+
+
+/* =====================================================
+   16. TABLES
+===================================================== */
+
+body table,
+body .table-container {
+
+    background-color: var(--surface-color);
+    color: var(--text-color);
+
+    border-color: var(--border-color);
+}
+
+body table th {
+
+    background-color: var(--surface-secondary);
+    color: var(--heading-color);
+}
+
+body table td {
+
+    background-color: var(--surface-color);
+    color: var(--text-color);
+}
+
+body table tr:hover td {
+
+    background-color: var(--primary-soft);
+}
+
+
+/* =====================================================
+   17. BADGES
+===================================================== */
+
+body .badge,
+body .status-badge,
+body .tag {
+
+    background-color: var(--primary-soft);
+    color: var(--text-color);
+}
+
+
+/* =====================================================
+   18. ALERTS AND MESSAGES
+===================================================== */
+
+body .message,
+body .alert,
+body .notification {
+
+    background-color: var(--surface-secondary);
+    color: var(--text-color);
+
+    border-color: var(--border-color);
+}
+
+body .success {
+
+    color: var(--success-color);
+}
+
+body .warning {
+
+    color: var(--warning-color);
+}
+
+body .error {
+
+    color: var(--danger-color);
+}
+
+
+/* =====================================================
+   19. FOOTER
+===================================================== */
+
+body footer,
+body .footer,
+body .footer-container {
+
+    background-color: var(--footer-color);
+    color: var(--text-color);
+
+    border-color: var(--border-color);
+}
+
+body footer a {
+
+    color: var(--link-color);
+}
+
+
+/* =====================================================
+   20. ICONS
+===================================================== */
+
+body .icon,
+body i,
+body .fa {
+
+    transition: color 0.35s ease;
+}
+
+body .primary-icon,
+body .icon-primary {
+
+    color: var(--primary-color);
+}
+
+
+/* =====================================================
+   21. SETTINGS PANEL
+===================================================== */
+
+body .settings-panel,
+body .settings-card {
+
+    background-color: var(--surface-color);
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+
+    box-shadow: 0 8px 25px var(--shadow-color);
+}
+
+
+/* =====================================================
+   22. THEME SELECTOR
+===================================================== */
+
+.site-settings {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+.theme-switcher {
+
+    padding: 11px 15px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+
+    background-color: var(--surface-color);
+    color: var(--text-color);
+
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    box-shadow: 0 4px 12px var(--shadow-color);
+
+    transition: 0.35s ease;
+}
+
+.theme-switcher:hover {
+
+    transform: translateY(-2px);
+    border-color: var(--primary-color);
+}
+
+
+/* =====================================================
+   23. LANGUAGE SELECTOR
+===================================================== */
+
+.language-switcher {
+
+    padding: 11px 15px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+
+    background-color: var(--surface-color);
+    color: var(--text-color);
+
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.35s ease;
+}
+
+.language-switcher:hover {
+
+    transform: translateY(-2px);
+    border-color: var(--primary-color);
+}
+
+
+/* =====================================================
+   24. SCROLLBAR
+===================================================== */
+
+body {
+
+    scrollbar-color: var(--primary-color) var(--bg-color);
+}
+
+
+/* =====================================================
+   25. RESPONSIVE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .site-settings {
+
+        gap: 8px;
+    }
+
+    .theme-switcher,
+    .language-switcher {
+
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .site-settings {
+
+        width: 100%;
+    }
+
+    .theme-switcher,
+    .language-switcher {
+
+        flex: 1;
+    }
+}

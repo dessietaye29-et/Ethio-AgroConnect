@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmConnect | Products</title>
+    <link rel="stylesheet" href="product.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">🌱</span>
+            <span>Farm<span class="logo-highlight">Connect</span></span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="product.html" class="active">Products</a>
+            <a href="farmer.html">Farmers</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-btn" type="button" aria-label="Shopping cart">
+                <span>🛒</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">🌾 Fresh from Ethiopian Farms</span>
+
+            <h1>Discover Fresh<br>
+                <span>Farm Products</span>
+            </h1>
+
+            <p>
+                Buy fresh, quality agricultural products directly
+                from Ethiopian farmers. Support local agriculture
+                and enjoy farm-fresh food.
+            </p>
+
+            <a href="#product" class="hero-btn">Explore Products <span>→</span></a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80"
+                alt="Fresh vegetables at a farm market">
+            <div class="floating-card">
+                <span class="floating-icon">🌿</span>
+                <div>
+                    <strong>100% Fresh</strong>
+                    <small>Direct from farmers</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats">
+        <div class="stat">
+            <span class="stat-icon">🥬</span>
+            <div>
+                <h3>Fresh Products</h3>
+                <p>Quality farm products</p>
+            </div>
+        </div>
+
+        <div class="stat">
+            <span class="stat-icon">👨‍🌾</span>
+            <div>
+                <h3>Local Farmers</h3>
+                <p>Support Ethiopian farmers</p>
+            </div>
+        </div>
+
+        <div class="stat">
+            <span class="stat-icon">🚚</span>
+            <div>
+                <h3>Farm to Customer</h3>
+                <p>Direct product connection</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <main class="products-section" id="products">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">OUR MARKETPLACE</span>
+                <h2>Explore Our Products</h2>
+                <p>Find the best agricultural products from local farmers.</p>
+            </div>
+        </div>
+
+        <!-- SEARCH AND FILTER -->
+        <div class="filter-container">
+
+            <div class="search-box">
+                <span>🔍</span>
+                <input type="search" id="searchInput" placeholder="Search products...">
+            </div>
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <!-- Cereals -->
+                <option value="maize">Maize (Corn)</option>
+                <option value="teff">Teff</option>
+                <option value="wheat">Wheat</option>
+                <option value="barley">Barley</option>
+                <option value="sorghum">Sorghum</option>
+                <option value="millet">Millet</option>
+
+                <!-- Vegetables -->
+                <option value="tomato">Tomato</option>
+                <option value="potato">Potato</option>
+                <option value="onion">Onion</option>
+                <option value="garlic">Garlic</option>
+                <option value="cabbage">Cabbage</option>
+                <option value="carrot">Carrot</option>
+                <option value="beetroot">Beetroot</option>
+                <option value="lettuce">Lettuce</option>
+                <option value="spinach">Spinach</option>
+                <option value="kale">Kale</option>
+                <option value="green_pepper">Green Pepper</option>
+                <option value="red_pepper">Red Pepper</option>
+                <option value="hot_pepper">Hot Pepper</option>
+                <option value="broccoli">Broccoli</option>
+                <option value="cauliflower">Cauliflower</option>
+                <option value="cucumber">Cucumber</option>
+                <option value="pumpkin">Pumpkin</option>
+                <option value="zucchini">Zucchini</option>
+                <option value="eggplant">Eggplant</option>
+                <option value="green_bean">Green Bean</option>
+                <option value="peas">Peas</option>
+                <option value="okra">Okra</option>
+                <option value="celery">Celery</option>
+                <option value="radish">Radish</option>
+                <option value="sweet_potato">Sweet Potato</option>
+                <option value="ginger">Ginger</option>
+
+                <!-- Fruits -->
+                <option value="banana">Banana</option>
+                <option value="mango">Mango</option>
+                <option value="avocado">Avocado</option>
+                <option value="papaya">Papaya</option>
+                <option value="orange">Orange</option>
+                <option value="lemon">Lemon</option>
+                <option value="watermelon">Watermelon</option>
+                <option value="apple">Apple</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="default">Sort Products</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+        </div>
+
+        <!-- PRODUCT GRID -->
+        <div class="product-grid" id="productGrid">
+
+            <article class="product-card" data-category="vegetable" data-price="45">
+                <div class="product-image">
+                    <img src="tomatoo.jpg" alt="Fresh tomatoes">
+                    <span class="product-badge">Fresh</span>
+                </div>
+                <div class="product-info">
+                    <span class="category-name">Vegetable</span>
+                    <h3>Fresh Tomato</h3>
+                    <p class="product-location">📍 Ethiopia</p>
+                    <div class="product-bottom">
+                        <div class="price">45 ETB <small>/ kg</small></div>
+                        <button class="add-btn" data-product="Fresh Tomato" type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="vegetable" data-price="35">
+                <div class="product-image">
+                    <img src="potato.jpg" alt="Potatoes">
+                    <span class="product-badge">Popular</span>
+                </div>
+                <div class="product-info">
+                    <span class="category-name">Vegetable</span>
+                    <h3>Potato</h3>
+                    <p class="product-location">📍 Ethiopia</p>
+                    <div class="product-bottom">
+                        <div class="price">35 ETB <small>/ kg</small></div>
+                        <button class="add-btn" data-product="Potato" type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="grain" data-price="65">
+                <div class="product-image">
+                    <img src="maize.jpg" alt="Maize">
+                    <span class="product-badge">Farm Fresh</span>
+                </div>
+                <div class="product-info">
+                    <span class="category-name">Grain</span>
+                    <h3>Maize (Corn)</h3>
+                    <p class="product-location">📍 Ethiopia</p>
+                    <div class="product-bottom">
+                        <div class="price">65 ETB <small>/ kg</small></div>
+                        <button class="add-btn" data-product="Maize" type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="vegetable" data-price="40">
+                <div class="product-image">
+                    <img src="carrot.jpg" alt="Fresh carrots">
+                    <span class="product-badge">Fresh</span>
+                </div>
+                <div class="product-info">
+                    <span class="category-name">Vegetable</span>
+                    <h3>Carrot</h3>
+                    <p class="product-location">📍 Ethiopia</p>
+                    <div class="product-bottom">
+                        <div class="price">40 ETB <small>/ kg</small></div>
+                        <button class="add-btn" data-product="Carrot" type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="fruit" data-price="80">
+                <div class="product-image">
+                    <img src="mango.jpg" alt="Fresh mangoes">
+                    <span class="product-badge">Seasonal</span>
+                </div>
+                <div class="product-info">
+                    <span class="category-name">Fruit</span>
+                    <h3>Mango</h3>
+                    <p class="product-location">📍 Ethiopia</p>
+                    <div class="product-bottom">
+                        <div class="price">80 ETB <small>/ kg</small></div>
+                        <button class="add-btn" data-product="Mango" type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="vegetable" data-price="30">
+                <div class="product-image">
+                    <img src="onion.jpg" alt="Fresh onions">
+                    <span class="product-badge">Fresh</span>
+                </div>
+                <div class="product-info">
+                    <span class="category-name">Vegetable</span>
+                    <h3>Onion</h3>
+                    <p class="product-location">📍 Ethiopia</p>
+                    <div class="product-bottom">
+                        <div class="price">30 ETB <small>/ kg</small></div>
+                        <button class="add-btn" data-product="Onion" type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="grain" data-price="120">
+                <div class="product-image">
+                    <img src="eheat.jpg" alt="Wheat crop">
+                    <span class="product-badge">Quality</span>
+                </div>
+                <div class="product-info">
+                    <span class="category-name">Grain</span>
+                    <h3>Wheat</h3>
+                    <p class="product-location">📍 Ethiopia</p>
+                    <div class="product-bottom">
+                        <div class="price">120 ETB <small>/ kg</small></div>
+                        <button class="add-btn" data-product="Wheat" type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="fruit" data-price="90">
+                <div class="product-image">
+                    <img src="banna.jpg" alt="Bananas">
+                    <span class="product-badge">Fresh</span>
+                </div>
+                <div class="product-info">
+                    <span class="category-name">Fruit</span>
+                    <h3>Banana</h3>
+                    <p class="product-location">📍 Ethiopia</p>
+                    <div class="product-bottom">
+                        <div class="price">90 ETB <small>/ kg</small></div>
+                        <button class="add-btn" data-product="Banana" type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="emptyMessage" class="empty-message" hidden>
+            No products found. Try another search.
+        </p>
+
+    </main>
+
+    <!-- CTA -->
+    <section class="farmer-cta">
+        <div class="cta-content">
+            <span class="cta-tag">FOR FARMERS</span>
+            <h2>Are You a Farmer?</h2>
+            <p>
+                Join FarmConnect, showcase your agricultural products
+                and connect with customers.
+            </p>
+            <a href="register.html" class="cta-btn">Register as a Farmer →</a>
+        </div>
+        <div class="cta-icon">🌾</div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-logo">
+            🌱 FarmConnect
+        </div>
+        <p>Connecting Ethiopian farmers with customers.</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p class="copyright">
+            © 2026 FarmConnect. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="jquery-4-1-0.js"></script>
+    <script src="product.js"></script>
+
+</body>
+
+</html>

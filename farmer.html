@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroConnect | Farmer Dashboard</title>
+
+    <link rel="stylesheet" href="farmer.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i>
+            <span>Agro<span class="logo-highlight">Connect</span></span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="farmer.htm" class="active">Farmers</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Join Now</a>
+        </div>
+
+        <button class="menu-btn" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">
+                <i class="fa-solid fa-seedling"></i>
+                Empowering Ethiopian Agriculture
+            </span>
+
+            <h1>Connecting Farmers<br>
+                <span>With Better Markets</span>
+            </h1>
+
+            <p>
+                Grow your business, showcase your harvest and connect
+                directly with customers. AgroConnect makes agricultural
+                trading easier, smarter and more accessible.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="primary-btn">
+                    Explore Products <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="farmer-register.html" class="secondary-btn">
+                    Become a Farmer
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>2,500+</h3>
+                    <p>Farmers</p>
+                </div>
+
+                <div class="stat">
+                    <h3>10,000+</h3>
+                    <p>Products</p>
+                </div>
+
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Locations</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="greatFarmland.png" alt="Green agricultural farm">
+
+            <div class="floating-card">
+                <div class="floating-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div>
+                    <h4>Grow Your Market</h4>
+                    <p>Connect directly with buyers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search -->
+    <section class="search-section">
+        <div class="search-box">
+            <div class="search-input">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search vegetables, grains, fruits...">
+            </div>
+
+            <div class="location-input">
+                <i class="fa-solid fa-location-dot"></i>
+                <input type="text" placeholder="Location">
+            </div>
+
+            <button class="search-btn">Search Products</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories section-container">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">Explore agriculture</span>
+                <h2>Product Categories</h2>
+            </div>
+            <a href="product.html" class="view-link">View All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="category-grid">
+            <a href="product.html" class="category-card">
+                <div class="category-icon vegetables">
+                    <i class="fa-solid fa-carrot"></i>
+                </div>
+                <h3>Vegetables</h3>
+                <p>Fresh vegetables</p>
+            </a>
+
+            <a href="product.html" class="category-card">
+                <div class="category-icon fruits">
+                    <i class="fa-solid fa-apple-whole"></i>
+                </div>
+                <h3>Fruits</h3>
+                <p>Healthy fresh fruits</p>
+            </a>
+
+            <a href="product.html" class="category-card">
+                <div class="category-icon grains">
+                    <i class="fa-solid fa-wheat-awn"></i>
+                </div>
+                <h3>Grains</h3>
+                <p>Quality grains</p>
+            </a>
+
+            <a href="product.html" class="category-card">
+                <div class="category-icon dairy">
+                    <i class="fa-solid fa-cow"></i>
+                </div>
+                <h3>Dairy</h3>
+                <p>Milk and dairy products</p>
+            </a>
+
+            <a href="product.html" class="category-card">
+                <div class="category-icon livestock">
+                    <i class="fa-solid fa-egg"></i>
+                </div>
+                <h3>Livestock</h3>
+                <p>Farm animals</p>
+            </a>
+
+            <a href="product.html" class="category-card">
+                <div class="category-icon coffee">
+                    <i class="fa-solid fa-mug-hot"></i>
+                </div>
+                <h3>Coffee</h3>
+                <p>Quality Ethiopian coffee</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products-section" id="products">
+        <div class="section-container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">Fresh from the farm</span>
+                    <h2>Featured Products</h2>
+                </div>
+
+                <a href="product.html" class="view-link">
+                    View All <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
+                            alt="Fresh vegetables">
+                        <span class="product-badge">Fresh</span>
+                        <button class="favorite" aria-label="Favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category">Vegetables</span>
+                        <h3>Fresh Vegetables</h3>
+                        <p class="farmer-name">
+                            <i class="fa-solid fa-user"></i> Abebe Farm
+                        </p>
+                        <p class="product-location">
+                            <i class="fa-solid fa-location-dot"></i> Bahir Dar
+                        </p>
+
+                        <div class="product-bottom">
+                            <div class="price">
+                                <h4>45 ETB <span>/ kg</span></h4>
+                            </div>
+
+                            <a href="product-details.html" class="buy-btn">
+                                Details
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80"
+                            alt="Fresh corn">
+                        <span class="product-badge">Available</span>
+                        <button class="favorite" aria-label="Favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category">Grains</span>
+                        <h3>Fresh Corn</h3>
+                        <p class="farmer-name">
+                            <i class="fa-solid fa-user"></i> Tesfaye Farm
+                        </p>
+                        <p class="product-location">
+                            <i class="fa-solid fa-location-dot"></i> Gondar
+                        </p>
+
+                        <div class="product-bottom">
+                            <div class="price">
+                                <h4>35 ETB <span>/ kg</span></h4>
+                            </div>
+
+                            <a href="product-details.html" class="buy-btn">
+                                Details
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1577234286642-fc512a5f8f11?auto=format&fit=crop&w=800&q=80"
+                            alt="Fresh potatoes">
+                        <span class="product-badge">Popular</span>
+                        <button class="favorite" aria-label="Favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category">Vegetables</span>
+                        <h3>Potatoes</h3>
+                        <p class="farmer-name">
+                            <i class="fa-solid fa-user"></i> Hana Farm
+                        </p>
+                        <p class="product-location">
+                            <i class="fa-solid fa-location-dot"></i> Debre Markos
+                        </p>
+
+                        <div class="product-bottom">
+                            <div class="price">
+                                <h4>30 ETB <span>/ kg</span></h4>
+                            </div>
+
+                            <a href="product-details.html" class="buy-btn">
+                                Details
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80"
+                            alt="Ethiopian coffee">
+                        <span class="product-badge">Quality</span>
+                        <button class="favorite" aria-label="Favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category">Coffee</span>
+                        <h3>Organic Coffee</h3>
+                        <p class="farmer-name">
+                            <i class="fa-solid fa-user"></i> Dawit Farm
+                        </p>
+                        <p class="product-location">
+                            <i class="fa-solid fa-location-dot"></i> Jimma
+                        </p>
+
+                        <div class="product-bottom">
+                            <div class="price">
+                                <h4>250 ETB <span>/ kg</span></h4>
+                            </div>
+
+                            <a href="product-details.html" class="buy-btn">
+                                Details
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Farmer Promotion -->
+    <section class="farmer-promo">
+        <div class="promo-content">
+            <span class="section-label light-label">For agricultural producers</span>
+            <h2>Are You a Farmer?</h2>
+
+            <p>
+                Bring your products online, reach more customers,
+                manage your agricultural business and discover new
+                opportunities through AgroConnect.
+            </p>
+
+            <a href="register.html" class="promo-btn">
+                Register as a Farmer <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="promo-image">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1000&q=80"
+                alt="Farmer working on a farm">
+        </div>
+    </section>
+
+    <!-- Why AgroConnect -->
+    <section class="why-section section-container">
+        <div class="section-heading centered">
+            <div>
+                <span class="section-label">Our advantages</span>
+                <h2>Why Choose AgroConnect?</h2>
+                <p>Building a better connection between farmers and customers.</p>
+            </div>
+        </div>
+
+        <div class="benefit-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fa-solid fa-handshake"></i>
+                </div>
+                <h3>Direct Connection</h3>
+                <p>Connect farmers and customers without unnecessary intermediaries.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fa-solid fa-earth-africa"></i>
+                </div>
+                <h3>Local Market</h3>
+                <p>Discover products available from farmers in different locations.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3>Trusted Platform</h3>
+                <p>Build a transparent agricultural marketplace with farmer profiles.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3>Business Growth</h3>
+                <p>Help farmers expand their businesses and discover new buyers.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-leaf"></i>
+                    <span>Agro<span class="logo-highlight">Connect</span></span>
+                </div>
+
+                <p>
+                    Connecting farmers with customers to create a
+                    smarter, more accessible agricultural marketplace.
+                </p>
+
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="product.html">Products</a>
+                <a href="farmer.html">Farmers</a>
+                <a href="about.html">About</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>For Farmers</h3>
+                <a href="farmer-register.html">Register</a>
+                <a href="farmer-dashboard.html">Dashboard</a>
+                <a href="product.html">Sell Products</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <a href="contact.html">Contact Us</a>
+                <a href="mailto:info@agroconnect.com">Email</a>
+                <a href="#">Ethiopia</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AgroConnect. All rights reserved.</p>
+            <p>Growing Together <i class="fa-solid fa-seedling"></i></p>
+        </div>
+    </footer>
+
+    <script src="jquery-4-1-0.js"></script>
+    <script src="farmer.js"></script>
+</body>
+
+</html>
